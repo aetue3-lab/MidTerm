@@ -1,0 +1,158 @@
+/*
+
+CSS rules you may need:
+- font-family
+    - Arial, sans-serif
+- line-height
+- color
+- margin
+- padding
+- background-color
+- border-radius
+- border-left
+- border-bottom
+- margin-top
+- padding-left
+- padding-bottom
+- width
+- height
+- margin-bottom
+- font-size
+
+Pseudo classes you may need:
+- :hover
+- :first-letter
+- :nth-child
+
+*/
+
+/* Write your CSS code here */
+
+
+:root{
+  --sky: #44a9d9;
+  --sky-dark: #2f95c7;
+  --page: #e8f6fb;
+  --ink: #333;
+  --line: #dfe9ef;
+  --muted: #6b7b88;
+}
+
+
+html,body{
+  height: 100%;
+}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: black;
+  background-color: #e7f6f8;
+  margin: 100px;
+  padding: 24px 12px;
+}
+
+
+main{
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+}
+
+
+header{
+  text-align: center;
+  margin-bottom: 18px;
+}
+header h1{
+  display: block;
+  max-width: 800px;
+  background-color: #3498db;
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 8px;
+  margin: 0 auto;
+  font-size: 1.4rem;
+  letter-spacing: .2px;
+}
+
+
+section{
+  background: #fff;
+  border-radius: 8px;
+  padding: 14px 16px 18px;
+  margin: 18px 0;
+  border: 1px solid #f1f5f8;
+}
+
+
+section h2{
+  display: block;
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  font-size: 1.15rem;
+  background: #ffffff;
+  border: 1px solid #eef3f6;
+  border-bottom: 3px solid  #3498db;
+  border-left: 3px solid  #3498db;
+  
+}
+
+
+section p:first-of-type::first-letter{
+  font-size: 2.2rem;
+  font-weight: 700;
+  color:  #3498db;
+  line-height: 1;
+  margin-right: 4px;
+}
+
+
+section img{
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 12px 0 0;
+  box-shadow: 0 6px 16px rgba(0,0,0,.15);
+}
+
+
+table{
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 10px;
+  border: 1px solid #eef3f6;
+  overflow: hidden; 
+}
+th{
+  background-color: #3498db;
+  color: #fff;
+  text-align: left;
+}
+th, td{
+  padding: 10px 12px;
+}
+tbody tr:nth-child(odd) td{
+  background: #f7fafc;
+}
+tbody tr + tr td{
+  border-top: 1px solid #eef3f6;
+}
+tbody tr:hover td {
+  background: #e8faff !important;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+
+
+footer{
+  color: gray;
+  font-size: .9rem;
+  text-align: center;
+  margin-top: 16px;
+}
